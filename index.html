@@ -448,6 +448,7 @@
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
+      align-items: start;
     }
 
     .card {
@@ -1233,12 +1234,13 @@
             <span>Download APK</span>
           </a>
 
-          <details class="install-steps">
+          <details class="install-steps" open>
             <summary>First-time install steps</summary>
             <ol>
-              <li>Tap <strong>Download APK</strong> and wait for <code>ApexRush3D.apk</code> to finish.</li>
-              <li>Open the file. If prompted, allow <strong>Install unknown apps</strong> for your browser or Files app.</li>
-              <li>Tap <strong>Install</strong> and launch Apex Rush 3D in landscape mode. Future updates install right over the existing app without losing saves.</li>
+              <li>Download and tap <code>ApexRush3D.apk</code> in your browser notifications or Files app.</li>
+              <li>If prompted, tap <strong>Settings</strong> and turn on <strong>Allow from this source</strong> (per-app &ldquo;Install unknown apps&rdquo; permission for Chrome/Files on Android 8.0+), then go back and tap <strong>Install</strong>.</li>
+              <li>If Google Play Protect shows a warning for an app outside the Play Store, tap to proceed if you trust the download.</li>
+              <li>Open the game and sign in with Google or Username + PIN to sync progress with PC.</li>
             </ol>
           </details>
         </article>
@@ -1281,7 +1283,7 @@
             <span>Download ZIP</span>
           </a>
 
-          <details class="install-steps">
+          <details class="install-steps" open>
             <summary>First-time install steps (SmartScreen)</summary>
             <ol>
               <li>Extract <code>ApexRush3D-Windows.zip</code> to any folder (no installer required).</li>
@@ -1304,7 +1306,7 @@
           </p>
         </div>
         <div class="feature-card">
-          <div class="feature-num">02 / CIRCUITS</div>
+          <div class="feature-num">02 / MAPS</div>
           <h3 class="feature-title">4 Tracks</h3>
           <p class="feature-desc">
             Coastal, Canyon, Midnight, and Alpine Pass featuring alternate branching shortcut routes.
