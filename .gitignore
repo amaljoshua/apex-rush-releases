@@ -1,0 +1,17 @@
+# Never commit release binaries or signing secrets
+*.apk
+*.aab
+*.idsig
+*.exe
+*.zip
+*.keystore
+*.jks
+key.properties
+
+# Local / deployment clutter
+.vercel/
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
