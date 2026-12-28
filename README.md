@@ -1,18 +1,40 @@
-# Apex Rush 3D — Downloads & Releases
+# Apex Rush 3D — Official Game Site
 
-Official public download page and binary releases repository for **Apex Rush 3D** (Android `.apk` & Windows `.exe`).
+Experimental frontend redesign for the official Android and Windows download site. The Godot game and Cloudflare multiplayer backend remain separate.
 
-> The Godot 4.8 source code repository is kept private. Release binaries are attached exclusively to [GitHub Releases](https://github.com/amaljoshua/apex-rush-releases/releases) — do not commit `.apk`, `.exe`, `.zip`, or `.keystore` files to Git.
+## Local development
 
-## Files
-- `index.html` — Static download page (plain HTML/CSS/JS, zero build step)
-- `logo.jpg` — Official emblem, favicon, and Open Graph preview image
-- `vercel.json` — Minimal static hosting headers
+Serve the repository root with any static HTTP server. For example
+
+```sh
+python -m http.server 4173
+```
+
+Open http://localhost:4173/. No dependencies are required for the site itself.
+
+## Tests and production build
+
+With Node.js installed
+
+```sh
+npm test
+npm run build
+```
+
+The build copies the static site into `dist/`. Vercel is configured to run the same build and serve that directory. The repository also works directly from its root with a static host.
+
+## Integrations
+
+- Platform download links use the latest GitHub release metadata, with the original GitHub release download URLs as fallbacks.
+- Server status and track leaderboards use the existing Cloudflare Worker endpoints. The leaderboard supports refresh and handles unavailable services.
+- Release version, file sizes and download counts are displayed from GitHub when available.
+- Release binaries and signing secrets must stay out of Git. Upload APK and Windows ZIP files to [GitHub Releases](https://github.com/amaljoshua/apex-rush-releases/releases).
 
 ## Credits
-Created & Developed by **Amal Joshua AP** ([github.com/amaljoshua](https://github.com/amaljoshua)).
+
+Created and developed by [Amal Joshua AP](https://github.com/amaljoshua).
 
 - 3D Vehicles: 6 models by [vinish.dev](https://vinish.dev/free-3d-models/) (CC BY 4.0, recoloured in-game)
 - Environment HDRIs: Poly Haven (CC0)
-- Typography: Barlow Condensed & Russo One (SIL OFL 1.1)
+- Typography: Barlow Condensed and Inter (SIL OFL 1.1)
 - Engine: Godot 4.8 (MIT)
